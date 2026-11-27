@@ -1,0 +1,3 @@
+{"seq":20,"proof":"proof-a","person":"p-3","bundle":"file-x","handled":"file-a","from":0,"until":18,"status":"pending"}
+{"seq":21,"proof":"proof-a","person":"p-3","bundle":"file-x","handled":"file-a","from":0,"until":18,"status":"confirmed"}
+{"seq":25,"proof":"proof-c","person":"p-6","bundle":"file-x","handled":"file-c","from":15,"until":30,"status":"confirmed"}

@@ -1,0 +1,9 @@
+{"seq":10,"event":"r-1","kind":"assigned","person":"p-1","bundle":"file-x","rev":1,"view":"first"}
+{"seq":11,"event":"r-2","kind":"read","person":"p-1","bundle":"file-x","rev":1,"view":"first"}
+{"seq":12,"event":"r-3","kind":"opinion","person":"p-1","bundle":"file-x","rev":1,"view":"first"}
+{"seq":13,"event":"r-4","kind":"read","person":"p-2","bundle":"file-x","rev":1,"view":"first"}
+{"seq":14,"event":"r-5","kind":"opinion","person":"p-2","bundle":"file-x","rev":1,"view":"first"}
+{"seq":15,"event":"r-6","kind":"read","person":"p-3","bundle":"file-x","rev":1,"view":"review"}
+{"seq":16,"event":"r-7","kind":"opinion","person":"p-3","bundle":"file-x","rev":1,"view":"review"}
+{"seq":17,"event":"r-8","kind":"read","person":"p-4","bundle":"file-y","rev":1,"view":"first"}
+{"seq":22,"event":"r-9","kind":"assigned","person":"p-4","bundle":"file-x","rev":1,"view":"review"}

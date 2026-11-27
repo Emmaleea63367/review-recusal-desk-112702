@@ -1,0 +1,6 @@
+{"seq":3,"person":"p-1","unit":"unit-a","roles":["first","review"],"from":0,"until":50}
+{"seq":4,"person":"p-2","unit":"unit-a","roles":["first"],"from":0,"until":60}
+{"seq":5,"person":"p-3","unit":"unit-b","roles":["first","review"],"from":0,"until":50}
+{"seq":6,"person":"p-4","unit":"unit-c","roles":["first","review"],"from":0,"until":50}
+{"seq":7,"person":"p-5","unit":"unit-c","roles":["recusal"],"from":0,"until":50}
+{"seq":8,"person":"p-6","unit":"unit-e","roles":["review"],"from":20,"until":90}
